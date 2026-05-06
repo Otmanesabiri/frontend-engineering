@@ -1,0 +1,632 @@
+{
+  "version": 2,
+  "generatedAt": "2026-05-06",
+  "maxFilesPerTask": 3,
+  "routingPrinciples": [
+    "Start with the core routing file",
+    "Load at most 3 files per task",
+    "Do not preload examples unless explicitly requested",
+    "Use cached facts from session memory before rereading source files"
+  ],
+  "coreRouting": {
+    "performance": [
+      "01-critical-rendering-path.md",
+      "02-core-web-vitals.md",
+      "07-network-performance.md"
+    ],
+    "rendering": [
+      "05-rendering-strategies.md",
+      "01-critical-rendering-path.md"
+    ],
+    "bundle_and_js": [
+      "04-javascript-performance.md",
+      "09-performance-checklist.md"
+    ],
+    "css_and_layout": [
+      "03-css-performance.md",
+      "02-core-web-vitals.md"
+    ],
+    "state": [
+      "06-state-management.md",
+      "contracts/state-ux-mapping.md"
+    ],
+    "network": [
+      "07-network-performance.md",
+      "playbooks/cache-strategy.md"
+    ],
+    "micro_frontends": [
+      "08-micro-frontends.md",
+      "rules/architecture.rules.md"
+    ],
+    "a11y_and_testing": [
+      "10-accessibility-performance.md",
+      "11-performance-testing.md"
+    ]
+  },
+  "skills": [
+    {
+      "id": "01-critical-rendering-path",
+      "file": "01-critical-rendering-path.md",
+      "category": "performance",
+      "title": "01 critical rendering path",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cdn",
+        "ssr",
+        "preload",
+        "prefetch",
+        "long task"
+      ],
+      "relatedFiles": [
+        "02-core-web-vitals",
+        "07-network-performance"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "02-core-web-vitals",
+      "file": "02-core-web-vitals.md",
+      "category": "performance",
+      "title": "02 core web vitals",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "rum",
+        "lighthouse",
+        "ssr",
+        "contain",
+        "preload",
+        "worker",
+        "long task"
+      ],
+      "relatedFiles": [
+        "01-critical-rendering-path",
+        "03-css-performance",
+        "04-javascript-performance"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "03-css-performance",
+      "file": "03-css-performance.md",
+      "category": "css",
+      "title": "03 css performance",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "ssr",
+        "bundle",
+        "virtualization",
+        "contain"
+      ],
+      "relatedFiles": [
+        "01-critical-rendering-path",
+        "02-core-web-vitals",
+        "09-performance-checklist"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "04-javascript-performance",
+      "file": "04-javascript-performance.md",
+      "category": "javascript",
+      "title": "04 javascript performance",
+      "keywords": [
+        "inp",
+        "ssr",
+        "bundle",
+        "tree shaking",
+        "worker",
+        "state",
+        "testing",
+        "long task"
+      ],
+      "relatedFiles": [
+        "02-core-web-vitals",
+        "09-performance-checklist",
+        "11-performance-testing"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "05-rendering-strategies",
+      "file": "05-rendering-strategies.md",
+      "category": "architecture",
+      "title": "05 rendering strategies",
+      "keywords": [
+        "lcp",
+        "cdn",
+        "cache",
+        "csr",
+        "ssr",
+        "ssg",
+        "rsc",
+        "bundle",
+        "state"
+      ],
+      "relatedFiles": [
+        "01-critical-rendering-path",
+        "07-network-performance",
+        "08-micro-frontends"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "06-state-management",
+      "file": "06-state-management.md",
+      "category": "architecture",
+      "title": "06 state management",
+      "keywords": [
+        "ssr",
+        "state",
+        "reducer"
+      ],
+      "relatedFiles": [
+        "contracts/state-ux-mapping",
+        "playbooks/design-state-flow",
+        "09-performance-checklist"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "07-network-performance",
+      "file": "07-network-performance.md",
+      "category": "network",
+      "title": "07 network performance",
+      "keywords": [
+        "lcp",
+        "cdn",
+        "cache",
+        "ssr",
+        "bundle",
+        "preload",
+        "prefetch",
+        "worker"
+      ],
+      "relatedFiles": [
+        "01-critical-rendering-path",
+        "playbooks/cache-strategy"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "08-micro-frontends",
+      "file": "08-micro-frontends.md",
+      "category": "architecture",
+      "title": "08 micro frontends",
+      "keywords": [
+        "cdn",
+        "ssr",
+        "bundle",
+        "contain",
+        "aria",
+        "worker",
+        "micro frontends",
+        "module federation"
+      ],
+      "relatedFiles": [
+        "rules/architecture.rules",
+        "09-performance-checklist"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "10-accessibility-performance",
+      "file": "10-accessibility-performance.md",
+      "category": "a11y",
+      "title": "10 accessibility performance",
+      "keywords": [
+        "inp",
+        "ssr",
+        "a11y",
+        "aria",
+        "testing",
+        "long task"
+      ],
+      "relatedFiles": [
+        "09-performance-checklist",
+        "11-performance-testing",
+        "diagnostics/tools"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "11-performance-testing",
+      "file": "11-performance-testing.md",
+      "category": "testing",
+      "title": "11 performance testing",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "rum",
+        "lighthouse",
+        "cache",
+        "ssr",
+        "bundle",
+        "a11y",
+        "testing",
+        "long task"
+      ],
+      "relatedFiles": [
+        "10-accessibility-performance",
+        "09-performance-checklist",
+        "diagnostics/metrics"
+      ],
+      "loadTier": 2
+    }
+  ],
+  "playbooks": [
+    {
+      "id": "playbooks-cache-strategy",
+      "file": "playbooks/cache-strategy.md",
+      "category": "playbook",
+      "title": "cache strategy",
+      "keywords": [
+        "cdn",
+        "cache",
+        "ssr",
+        "worker"
+      ],
+      "relatedFiles": [
+        "07-network-performance"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "playbooks-choose-rendering-strategy",
+      "file": "playbooks/choose-rendering-strategy.md",
+      "category": "playbook",
+      "title": "choose rendering strategy",
+      "keywords": [
+        "cdn",
+        "cache",
+        "csr",
+        "ssr",
+        "ssg",
+        "rsc"
+      ],
+      "relatedFiles": [
+        "05-rendering-strategies"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "playbooks-design-state-flow",
+      "file": "playbooks/design-state-flow.md",
+      "category": "playbook",
+      "title": "design state flow",
+      "keywords": [
+        "ssr",
+        "state",
+        "reducer"
+      ],
+      "relatedFiles": [
+        "06-state-management"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "playbooks-legacy-performance-improvements",
+      "file": "playbooks/legacy-performance-improvements.md",
+      "category": "playbook",
+      "title": "legacy performance improvements",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "rum",
+        "lighthouse",
+        "ssr",
+        "preload",
+        "prefetch",
+        "worker",
+        "state",
+        "testing",
+        "long task"
+      ],
+      "relatedFiles": [
+        "09-performance-checklist",
+        "11-performance-testing"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "playbooks-optimize-lcp",
+      "file": "playbooks/optimize-lcp.md",
+      "category": "playbook",
+      "title": "optimize lcp",
+      "keywords": [
+        "lcp",
+        "rum",
+        "lighthouse",
+        "ssr",
+        "bundle",
+        "preload",
+        "long task"
+      ],
+      "relatedFiles": [
+        "02-core-web-vitals"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "playbooks-reduce-js-bundle",
+      "file": "playbooks/reduce-js-bundle.md",
+      "category": "playbook",
+      "title": "reduce js bundle",
+      "keywords": [
+        "ssr",
+        "bundle",
+        "worker",
+        "long task"
+      ],
+      "relatedFiles": [
+        "04-javascript-performance"
+      ],
+      "loadTier": 1
+    }
+  ],
+  "rules": [
+    {
+      "id": "rules-architecture",
+      "file": "rules/architecture.rules.md",
+      "category": "rules",
+      "title": "architecture.rules",
+      "keywords": [
+        "ssr",
+        "state"
+      ],
+      "relatedFiles": [
+        "08-micro-frontends"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "rules-network",
+      "file": "rules/network.rules.md",
+      "category": "rules",
+      "title": "network.rules",
+      "keywords": [
+        "cdn",
+        "cache",
+        "ssr",
+        "preload"
+      ],
+      "relatedFiles": [
+        "07-network-performance"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "rules-performance",
+      "file": "rules/performance.rules.md",
+      "category": "rules",
+      "title": "performance.rules",
+      "keywords": [
+        "lcp",
+        "inp",
+        "rum",
+        "lighthouse",
+        "cdn",
+        "ssr",
+        "worker",
+        "long task"
+      ],
+      "relatedFiles": [
+        "02-core-web-vitals"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "rules-rendering",
+      "file": "rules/rendering.rules.md",
+      "category": "rules",
+      "title": "rendering.rules",
+      "keywords": [
+        "lcp",
+        "ssr",
+        "preload"
+      ],
+      "relatedFiles": [
+        "01-critical-rendering-path"
+      ],
+      "loadTier": 1
+    },
+    {
+      "id": "rules-state",
+      "file": "rules/state.rules.md",
+      "category": "rules",
+      "title": "state.rules",
+      "keywords": [
+        "ssr",
+        "state"
+      ],
+      "relatedFiles": [
+        "06-state-management"
+      ],
+      "loadTier": 1
+    }
+  ],
+  "contracts": [
+    {
+      "id": "contracts-component-spec",
+      "file": "contracts/component-spec.md",
+      "category": "contract",
+      "title": "component spec",
+      "keywords": [
+        "lcp",
+        "ssr",
+        "a11y",
+        "aria",
+        "state"
+      ],
+      "relatedFiles": [
+        "10-accessibility-performance"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "contracts-design-to-code",
+      "file": "contracts/design-to-code.md",
+      "category": "contract",
+      "title": "design to code",
+      "keywords": [
+        "lcp",
+        "ssr",
+        "aria",
+        "state"
+      ],
+      "relatedFiles": [
+        "contracts/component-spec"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "contracts-state-ux-mapping",
+      "file": "contracts/state-ux-mapping.md",
+      "category": "contract",
+      "title": "state ux mapping",
+      "keywords": [
+        "rum",
+        "ssr",
+        "state",
+        "reducer"
+      ],
+      "relatedFiles": [
+        "06-state-management"
+      ],
+      "loadTier": 2
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "09-performance-checklist",
+      "file": "09-performance-checklist.md",
+      "category": "diagnostics",
+      "title": "09 performance checklist",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "rum",
+        "lighthouse",
+        "cdn",
+        "cache",
+        "ssr",
+        "bundle",
+        "tree shaking",
+        "preload",
+        "prefetch",
+        "worker",
+        "micro frontends",
+        "module federation",
+        "state",
+        "testing",
+        "long task"
+      ],
+      "relatedFiles": [
+        "02-core-web-vitals",
+        "11-performance-testing",
+        "diagnostics/audit-checklist"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "diagnostics-audit-checklist",
+      "file": "diagnostics/audit-checklist.md",
+      "category": "diagnostics",
+      "title": "audit checklist",
+      "keywords": [
+        "lcp",
+        "cdn",
+        "ssr",
+        "bundle",
+        "preload",
+        "testing"
+      ],
+      "relatedFiles": [
+        "09-performance-checklist"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "diagnostics-metrics",
+      "file": "diagnostics/metrics.md",
+      "category": "diagnostics",
+      "title": "metrics",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "rum",
+        "lighthouse",
+        "ssr",
+        "testing",
+        "long task"
+      ],
+      "relatedFiles": [
+        "02-core-web-vitals"
+      ],
+      "loadTier": 2
+    },
+    {
+      "id": "diagnostics-tools",
+      "file": "diagnostics/tools.md",
+      "category": "diagnostics",
+      "title": "tools",
+      "keywords": [
+        "rum",
+        "lighthouse",
+        "ssr",
+        "bundle",
+        "testing"
+      ],
+      "relatedFiles": [
+        "09-performance-checklist"
+      ],
+      "loadTier": 2
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "knowledge-01-critical-rendering-path",
+      "file": "knowledge/01-critical-rendering-path.md",
+      "category": "knowledge",
+      "title": "01 critical rendering path",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cdn",
+        "ssr",
+        "preload",
+        "prefetch",
+        "long task"
+      ],
+      "relatedFiles": [
+        "01-critical-rendering-path"
+      ],
+      "loadTier": 3
+    },
+    {
+      "id": "knowledge-02-core-web-vitals",
+      "file": "knowledge/02-core-web-vitals.md",
+      "category": "knowledge",
+      "title": "02 core web vitals",
+      "keywords": [
+        "lcp",
+        "inp",
+        "cls",
+        "ssr",
+        "preload"
+      ],
+      "relatedFiles": [
+        "02-core-web-vitals"
+      ],
+      "loadTier": 3
+    }
+  ]
+}
