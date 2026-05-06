@@ -1,82 +1,86 @@
 <div align="center">
-  <img src="img/cover1.png" alt="UI Design Skills Framework Cover" width="400px">
-  
-  <h1>UI Design Skills Framework v2.0</h1>
-  
-  <p><strong>The High-Performance Constraint Engine for AI-Augmented Engineering</strong></p>
+  <img src="img/cover1.png" alt="Frontend Engineering Skills Cover" width="400px">
+
+  <h1>Frontend Engineering Skills</h1>
+
+  <p><strong>A practical knowledge base for performance, rendering, state, network, and micro-frontends</strong></p>
 </div>
 
 <br />
 
-Developing modern interfaces is no longer just about writing CSS—it's about providing the right **constraints** to your AI agent (Cursor, Copilot, Windsurf). 
+This repository is dedicated to frontend skills: the rules, playbooks, contracts, and diagnostics used to reason about modern web applications.
 
-The **UI Design Skills Framework** is a production-grade documentation system designed to transform your AI assistant into a "Gold Standard" designer. It enforces strict design tokens, psychological UX laws, and advanced UI patterns while being mathematically optimized for **token efficiency**.
-
----
-
-## ⚡ AI-Ready Architecture: The "Token-Aware" Edge
-
-Unlike verbose documentation, this framework is engineered for the **Context Window** era:
-
-- **Semantic Density (Prompt Compression):** Core principles and components are written in a hybrid pseudo-code format, reducing token consumption by **~45%** without losing directive precision.
-- **Tiered Agent Loading:** A 5-tier routing system (`SKILL.md`) ensures your agent only loads what it needs.
-- **Example Isolation (Lazy Loading):** Heavy example files are isolated behind "Negative Prompts" to prevent accidental token bloat during routine tasks.
-- **Absolute Constraints:** Hardcoded HSL mirroring and 4px grids eliminate "vibe coding" and AI hallucinations.
+It is designed to help an AI assistant or a developer pick the right frontend strategy quickly, with a focus on measurable outcomes like Core Web Vitals, rendering behavior, bundle cost, and maintainability.
 
 ---
 
-## 🚀 Quickstart
+## What This Repo Contains
 
-Initialize the framework in your agent's environment:
+- **Rules** - Hard constraints for frontend architecture and performance in [skills/rules](skills/rules).
+- **Playbooks** - Step-by-step guidance for common optimization and design decisions in [skills/playbooks](skills/playbooks).
+- **Contracts** - Component specs, design-to-code mapping, and state UX mapping in [skills/contracts](skills/contracts).
+- **Diagnostics** - Audit checklists, metrics, and validation tools in [skills/diagnostics](skills/diagnostics).
+- **Knowledge** - Reference notes and supporting material in [skills/knowledge](skills/knowledge).
+- **Skill entry point** - The router and index live in [skills/SKILL.md](skills/SKILL.md).
+
+---
+
+## Quickstart
+
+Install the skill repository into your agent workspace:
 
 ```bash
 npx skills@latest add otmanesabiri/frontend-engineering
 ```
 
-Once installed, the agent will automatically reference the `.agents/` or `skills/` directory. For maximum performance in **Cursor**, add the path to `SKILL.md` in your `.cursorrules`.
+Then point your agent or editor to [skills/SKILL.md](skills/SKILL.md) so it can route to the right frontend guidance.
 
-### Tiered Loading Strategy
-| Tier | Scope | Files |
-| :--- | :--- | :--- |
-| **Tier 1** | **Mandatory** | `core-principles.md`, `tokens.md` |
-| **Tier 2** | **Reference** | `composants.md`, `lois-ux.md`, `mode-sombre.md` |
-| **Tier 3** | **Specialized** | `data-visualization.md`, `i18n-rtl.md`, `accessibility.md` |
-| **Tier 4** | **Extensions** | Navigation, Search, Performance, Mobile patterns |
-| **Tier 5** | **Lazy Load** | Examples (Isolated from default context) |
+Useful project scripts:
+
+```bash
+npm run build:index
+npm run check:frontmatter
+```
 
 ---
 
-## 🏆 Showcase: The Gold Standard
+## Main Topics
 
-See the framework in action. These are not manual designs; they are results of AI agents following our strict constraints:
-
-*   **[SaaS Analytics Dashboard](skills/design-interface/examples/showcase-saas/index1.html)** — *Miller's Law chunking, 3D animations, and Doherty-compliant skeletons.*
-*   **[Premium E-commerce Landing](skills/design-interface/examples/showcase-saas/index.html)** — *Dark mode HSL mirroring and conversion-optimized hierarchy.*
-
----
-
-## 🛠️ Advanced Extensions
-
-We've expanded the framework to cover complex real-world scenarios:
-
-*   **[Performance Design](skills/design-interface/extensions/performance-design.md)** — Skeletons, Optimistic UI, and perceived speed math.
-*   **[Navigation Patterns](skills/design-interface/extensions/navigation-patterns.md)** — Mobile-first sidebars, breadcrumbs, and command palettes.
-*   **[Search & Discovery](skills/design-interface/extensions/search-patterns.md)** — Faceted filtering and predictive search architecture.
-*   **[Mobile Patterns](skills/design-interface/extensions/mobile-patterns.md)** — Touch targets, gestures, and thumb-zone optimization.
+- Critical rendering path and loading strategy
+- Core Web Vitals optimization
+- CSS and layout performance
+- JavaScript and bundle size reduction
+- Rendering choices: SSR, CSR, and hybrid patterns
+- State management and data flow
+- Network performance and caching strategy
+- Micro-frontend architecture
+- Accessibility and performance tradeoffs
+- Performance testing and validation
 
 ---
 
-## 🧠 Core Philosophy
+## How To Use
 
-1. **Grayscale First:** If the hierarchy fails in B&W, color won't fix it.
-2. **Spacing > Borders:** Use proximity to group elements. Avoid "box trapping".
-3. **Atomic Decisions:** One decision per view = One primary action.
-4. **Physical Accuracy:** 44x44px targets. No arbitrary pixels.
-5. **Ethical Rigor:** un-subscribing == subscribing. No dark patterns.
+Start from the most specific document for the problem you are solving:
+
+- Performance issue? Read [skills/01-critical-rendering-path.md](skills/01-critical-rendering-path.md) or [skills/02-core-web-vitals.md](skills/02-core-web-vitals.md).
+- Rendering decision? Read [skills/05-rendering-strategies.md](skills/05-rendering-strategies.md).
+- State design? Read [skills/06-state-management.md](skills/06-state-management.md).
+- Network bottleneck? Read [skills/07-network-performance.md](skills/07-network-performance.md).
+- Large application structure? Read [skills/08-micro-frontends.md](skills/08-micro-frontends.md).
+
+For a quick overview before shipping, use [skills/09-performance-checklist.md](skills/09-performance-checklist.md).
 
 ---
+
+## Philosophy
+
+1. Measure before optimizing.
+2. Prefer explicit constraints over vague guidance.
+3. Minimize JavaScript wherever possible.
+4. Design for real loading states, not idealized demos.
+5. Make the architecture understandable before making it clever.
 
 <div align="center">
-  <p><em>Software engineering demands rigor. Interface design requires no less.</em></p>
-  <p>This framework condenses decades of design principles (Refactoring UI, Practical UI) into an automated, token-optimized engine for the next generation of developers.</p>
+  <p><em>Frontend quality is a systems problem, not just a visual one.</em></p>
 </div>
